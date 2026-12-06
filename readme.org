@@ -1,0 +1,15 @@
+* TODOS
+
+- Factor box into actual structure or just global consts
+- then have function and logic go through checking to make sure not to touch box-width and box-height.
+- better text-alignment with everything going on would be nice.
+- make backspace work when hitting begggining of line and then wrap to end of prev line
+- better text-traversal functions would be nice.
+- and cursor handling
+
+* Nano-editor
+
+- Gap Buffer
+- Better Bounding Logic
+- Emacs-keys
+- Open File, Close-file, Save-file, Save-as
